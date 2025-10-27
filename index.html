@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestor de Clases Offline</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header>
+        <h1>🎓 Gestor de Clases (Pendiente / En progreso / Finalizada)</h1>
+    </header>
+
+    <main>
+        <!-- Formulario -->
+        <section id="formulario">
+            <h2>Registrar clase</h2>
+
+            <div class="campo">
+                <label>Curso:</label>
+                <select id="selectCurso">
+                    <option value="">-- Selecciona un curso --</option>
+                    <option>Desarrollo multimedia</option>
+                    <option>Comercio electrónico</option>
+                    <option>Seguridad informática</option>
+                    <option>Aplicaciones con web services</option>
+                    <option>Arquitectura y programación web</option>
+                    <option>Plan de negocio</option>
+                </select>
+            </div>
+
+            <div class="campo">
+                <label>Imagen de referencia:</label>
+                <input type="file" id="imagenClase" accept="image/*" style="display:none;">
+                <button id="btnSeleccionarImagen" class="btn-imagen">📷 Tomar o seleccionar foto</button>
+                <div id="previewImagen" class="preview"></div>
+            </div>
+
+            <button id="btnRegistrar">Registrar clase (Pendiente)</button>
+        </section>
+
+        <!-- Listas -->
+        <section id="listas">
+            <div class="lista">
+                <h2>Pendientes</h2>
+                <ul id="pendientes"></ul>
+            </div>
+            <div class="lista">
+                <h2>En progreso</h2>
+                <ul id="enProgreso"></ul>
+            </div>
+            <div class="lista">
+                <h2>Finalizadas</h2>
+                <ul id="finalizadas"></ul>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>@Manuel Ayambo Ijuma</p>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,125 @@
+* {
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+  background-color: #f6f8fa;
+  margin: 0;
+  color: #333;
+}
+
+header {
+  background: #005f73;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+}
+
+main {
+  padding: 1rem;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.campo {
+  margin-bottom: 1rem;
+}
+
+input, select, button {
+  width: 100%;
+  padding: 0.5rem;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+button {
+  background: #0a9396;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #94d2bd;
+  color: #000;
+}
+
+#listas {
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.lista {
+  background: white;
+  border-radius: 10px;
+  padding: 1rem;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  width: 32%;
+  min-width: 300px;
+}
+
+.lista h2 {
+  text-align: center;
+  color: #0a9396;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  background: #f0f0f0;
+  margin: 0.5rem 0;
+  padding: 0.5rem;
+  border-radius: 8px;
+  text-align: center;
+}
+
+li img {
+  width: 100%;
+  max-width: 200px;
+  margin-top: 0.5rem;
+  border-radius: 8px;
+}
+
+.estado-btn {
+  display: block;
+  margin: 0.3rem auto;
+  padding: 0.4rem;
+  background: #005f73;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.estado-btn:hover {
+  background: #0a9396;
+}
+
+.btn-imagen {
+  background: #005f73;
+  color: white;
+  border: none;
+  padding: 0.7rem;
+  border-radius: 6px;
+  cursor: pointer;
+  width: 100%;
+  margin-top: 0.3rem;
+}
+
+.btn-imagen:hover {
+  background: #0a9396;
+}
+
+.preview img {
+  display: block;
+  margin-top: 0.5rem;
+  max-width: 200px;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
